@@ -38,6 +38,7 @@ The project is deployed and running in a production environment on Railway. You 
 - **ORM & Database:** SQLAlchemy 2.0 (Async) + PostgreSQL
 - **Dependency Manager:** uv
 - **Migrations:** Alembic
+- **Testing**: Pytest, Coverage, Mock
 - **Authentication:** FastAPI Users (JWT Strategy) (https://fastapi-users.github.io/)
 - **API Standardization:** FastAPI-JSONAPI (https://mts-ai.github.io/FastAPI-JSONAPI/)
 - **AI Integration:** Google Gemini SDK (https://ai.google.dev/gemini-api/docs)
