@@ -9,8 +9,8 @@ receiving a response, and saving them to the database.
 
 ## 📊 Status of Workflows
 
-[![Tests in Docker](https://github.com/OleksiiChudovskyi/prompt_manager/actions/workflows/tests_docker.yml/badge.svg?branch=main)](https://github.com/OleksiiChudovskyi/prompt_manager/actions/)
-[![Tests in VM](https://github.com/OleksiiChudovskyi/prompt_manager/actions/workflows/tests_vm.yml/badge.svg?branch=main)](https://github.com/OleksiiChudovskyi/prompt_manager/actions/)
+[![Tests in Docker](https://github.com/OleksiiChudovskyi/prompt_manager_api/actions/workflows/tests_docker.yml/badge.svg?branch=main)](https://github.com/OleksiiChudovskyi/prompt_manager_api/actions/)
+[![Tests in VM](https://github.com/OleksiiChudovskyi/prompt_manager_api/actions/workflows/tests_vm.yml/badge.svg?branch=main)](https://github.com/OleksiiChudovskyi/prompt_manager_api/actions/)
 
 ---
 
